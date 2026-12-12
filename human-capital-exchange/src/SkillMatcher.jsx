@@ -74,15 +74,7 @@ function SkillMatcher() {
                         <p>Role: {emp.title}</p>
                         <p>Department: {emp.department}</p>
                         <p>Availability: {emp.availability}%</p>
-                        <p
-  style={{
-    color: emp.score >= 80 ? "green" : "orange",
-    fontWeight: "bold"
-  }}
->
-  Match Score: {emp.score}%
-</p>
-                        <p>
+                                                <p>
                             Matching Skills: {emp.matchedSkills.join(", ")}
                         </p>
                     </div>
