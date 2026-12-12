@@ -1,16 +1,40 @@
-# React + Vite
+Human Capital Exchange
+Problem
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Organizations often hire externally without realizing existing employees already possess the required skills.
+Solution
 
-Currently, two official plugins are available:
+Human Capital Exchange helps organizations discover internal talent based on skills, availability, and role information before hiring externally.
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+    Employee Directory
+    Opportunity Matcher
+    Skill-Based Matching
+    Match Score Ranking
+    Matching Skills Explanation
+    Availability Tracking
+    Dashboard Metrics
 
-## React Compiler
+Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+    React
+    JavaScript
+    Vite
+    CSS
 
-## Expanding the ESLint configuration
+Data Source
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+HackNova Human Capital Exchange sample dataset.
+How It Works
+
+    Enter required skills.
+    Click Find Candidates.
+    View employees ranked by match score.
+    Review matching skills and availability.
+
+Future Scope
+
+    Resume Parsing
+    AI Skill Extraction
+    Career Path Recommendations
+    Project Matching
