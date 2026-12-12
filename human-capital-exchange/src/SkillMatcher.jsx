@@ -22,6 +22,14 @@ function SkillMatcher() {
             const score = Math.round(
                 (matched.length / requiredSkills.length) * 100
             );
+            const missingSkills = requiredSkills.filter(
+                (skill) =>
+                    !matched.some(
+                        (matchedSkill) =>
+                            matchedSkill.toLowerCase() === skill.toLowerCase()
+                    )
+
+            );
 
             return {
                 ...emp,
@@ -36,6 +44,13 @@ function SkillMatcher() {
             .sort((a, b) => b.score - a.score);
 
         setResults(filteredMatches);
+        const missingSkills = requiredSkills.filter(
+            (skill) =>
+                !matched.some(
+                    (matchedSkill) =>
+                        matchedSkill.toLowerCase() === skill.toLowerCase()
+                )
+        );
     };
 
     return (
