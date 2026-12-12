@@ -22,7 +22,9 @@ function App() {
           }}
         >
           <h3>{emp.name}</h3>
+          <p>Role: {emp.title}</p>
           <p>Department: {emp.department}</p>
+          <p>Availability: {emp.availability}%</p>
           <p>Skills: {emp.skills.join(", ")}</p>
         </div>
       ))}
