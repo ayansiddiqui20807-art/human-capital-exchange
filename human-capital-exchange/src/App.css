@@ -90,3 +90,44 @@ body {
   color: #2563eb;
   margin: 0;
 }
+
+h3 {
+  color: #1e40af;
+}
+
+p {
+  color: #374151;
+}
+
+.employee-card:hover {
+  transform: translateY(-3px);
+  transition: 0.2s;
+}
+
+.employee-card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.employee-card:hover {
+  transform: translateY(-4px);
+  transition: 0.2s ease;
+}
+
+.employee-card h3 {
+  color: #2563eb;
+}
+
+.page-title {
+  font-size: 2.5rem;
+}
+
+.matcher-container h2 {
+  color: #2563eb;
+}
+
+.matcher-button {
+  font-weight: bold;
+}

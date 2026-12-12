@@ -38,9 +38,9 @@ function App() {
     <p>Average Availability</p>
   </div>
 </div>
-
+      <SkillMatcher />
       <h2 className="section-title">
-        Employees
+         Internal Talent Directory
       </h2>
 
       <div className="employee-grid">
@@ -58,7 +58,7 @@ function App() {
         ))}
       </div>
 
-      <SkillMatcher />
+      
     </div>
   );
 }

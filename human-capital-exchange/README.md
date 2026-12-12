@@ -1,25 +1,25 @@
 Human Capital Exchange
-Problem
+Problem Statement
 
-Organizations often hire externally without realizing existing employees already possess the required skills.
+Organizations often hire externally without identifying employees who already possess the required skills.
 Solution
 
-Human Capital Exchange helps organizations discover internal talent based on skills, availability, and role information before hiring externally.
+Human Capital Exchange helps organizations discover internal talent based on skills, role, department, and availability before initiating external hiring.
 Features
 
     Employee Directory
+    Dashboard Metrics
     Opportunity Matcher
     Skill-Based Matching
     Match Score Ranking
     Matching Skills Explanation
     Availability Tracking
-    Dashboard Metrics
 
 Tech Stack
 
     React
-    JavaScript
     Vite
+    JavaScript
     CSS
 
 Data Source
@@ -29,10 +29,10 @@ How It Works
 
     Enter required skills.
     Click Find Candidates.
-    View employees ranked by match score.
+    View recommended employees.
     Review matching skills and availability.
 
-Future Scope
+Future Enhancements
 
     Resume Parsing
     AI Skill Extraction
