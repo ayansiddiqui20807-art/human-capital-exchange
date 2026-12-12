@@ -1,5 +1,5 @@
 import { employees } from "./employees";
-
+import SkillMatcher from "./SkillMatcher";
 function App() {
   return (
     <div style={{ padding: "30px" }}>
@@ -26,6 +26,7 @@ function App() {
           <p>Skills: {emp.skills.join(", ")}</p>
         </div>
       ))}
+      <SkillMatcher />
     </div>
   );
 }
