@@ -27,6 +27,7 @@ function SkillMatcher() {
                 ...emp,
                 score,
                 matchedSkills: matched,
+                missingSkills,
             };
         });
 
@@ -74,8 +75,11 @@ function SkillMatcher() {
                         <p>Role: {emp.title}</p>
                         <p>Department: {emp.department}</p>
                         <p>Availability: {emp.availability}%</p>
-                                                <p>
+                        <p>
                             Matching Skills: {emp.matchedSkills.join(", ")}
+                        </p>
+                        <p>
+                            Missing Skills: {emp.missingSkills.join(", ")}
                         </p>
                     </div>
                 ))
